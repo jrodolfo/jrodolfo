@@ -58,7 +58,7 @@ Backend service integrating with Solace PubSub+ featuring:
 ## 📊 Top Languages
 
 <p align="center">
-  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
+  <img height="170" src="./profile/languages.svg" alt="Top languages" />
 </p>
 
 ---
